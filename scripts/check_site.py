@@ -3,6 +3,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 import re
+from check_private_material import check
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -55,4 +56,5 @@ assert re.search(r"^\s*cp -r --parents fonts _site/$", (ROOT/".github/workflows/
 for path, text in texts.items():
     assert "fonts.googleapis.com" not in text and "fonts.gstatic.com" not in text, path+": load fonts from fonts/, not Google Fonts"
     assert "fonts/fonts.css" in text, path+": missing self-hosted fonts stylesheet"
+check()
 print("PASS: page, local links, metadata, publishing files, self-hosted fonts, preview disclosures and legal notice")

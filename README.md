@@ -113,3 +113,8 @@ Review mobile and desktop layouts and email links before publishing. Main requir
 ## Protecting unpublished work
 
 Keep unpublished plans, pricing, partner negotiations and other confidential details out of website files, commit history, issues and pull requests. Use access-controlled storage and agree on confidentiality terms before sharing sensitive details. A copyright notice does not make public information confidential.
+
+After reviewing the hook, enable it in each fresh clone with `git config --local core.hooksPath .githooks`.
+If you already use Git hooks, integrate `python3 scripts/check_private_material.py` into your existing pre-commit hook instead.
+The check rejects common planning filenames, spreadsheets, Git bundles and an exact archived document even if renamed.
+Review staged changes manually too. A renamed, edited copy can escape detection, and CI runs after submission.

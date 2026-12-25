@@ -25,3 +25,13 @@ __pycache__/
 *.py[cod]
 .vscode/
 .idea/
+
+# Local archives and commercial planning documents
+*.bundle
+*.xlsx
+*.xls
+*.numbers
+*.ods
+*[Bb]usiness?[Pp]lan*
+*[Ff]inancial?[Pp]rojection*
+*[Ff]ranchise?[Ff]ee*
