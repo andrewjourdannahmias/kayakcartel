@@ -47,4 +47,12 @@ assert 'Booking preview' in texts["index.html"] and 'This search is a preview' i
 assert 'Nothing is sent until you send that email' in texts["index.html"], "Keep email submission disclosure"
 assert "not a registered corporation" in texts["index.html"] and "belong to Andrew Jourdan" in texts["index.html"], "Keep the on-page legal notice (unregistered business, domain ownership)"
 assert "Nothing on this site is an offer to sell a franchise" in texts["index.html"], "Keep the franchise no-offer disclaimer"
-print("PASS: page, local links, metadata, publishing files, preview disclosures and legal notice")
+# Fonts are self-hosted so visitors' IP addresses are not sent to Google Fonts.
+font_css=ROOT/"fonts"/"fonts.css"
+font_files=re.findall(r"url\('([^']+)'\)", font_css.read_text())
+assert font_files and all((font_css.parent/f).is_file() for f in font_files), "fonts/fonts.css points to a missing font file"
+assert re.search(r"^\s*cp -r --parents fonts _site/$", (ROOT/".github/workflows/publish-pages.yml").read_text(), re.M), "publish-pages.yml must publish the fonts folder"
+for path, text in texts.items():
+    assert "fonts.googleapis.com" not in text and "fonts.gstatic.com" not in text, path+": load fonts from fonts/, not Google Fonts"
+    assert "fonts/fonts.css" in text, path+": missing self-hosted fonts stylesheet"
+print("PASS: page, local links, metadata, publishing files, self-hosted fonts, preview disclosures and legal notice")
