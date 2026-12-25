@@ -52,24 +52,24 @@ Nothing on this website or in this repository is an offer to sell, or a solicita
 
 ### Ownership
 
-The domain **kayakcartel.com** is registered to and held by **Andrew Nahmias**, professionally known as **Andrew Jourdan** (the "Owner").
+The domain **kayakcartel.com** is registered to and held by **Andrew Jourdan Nahmias** (the "Owner").
 
-Except for the third-party material listed below, the following are the property of the Owner:
+The Owner reserves any rights held in the branding and original work listed below. Copyright covers protectable expression. Names and short phrases are listed only as brand identifiers.
 
 - the name **Kayak Cartel** and the tagline **Every Shoreline. Every State. One Crew.**;
 - the KC paddle badge logo and all other original artwork drawn for the site;
-- the business concept as described on the site, including its network structure, dealer referral system, single booking system, linked social channel model and national sponsorship model;
-- the website's design, layout, text, code, color scheme and organization.
+- the original text and illustrations explaining the network, referrals, bookings and sponsorships. The underlying business model is excluded from this copyright claim.
+- the original site text, code and creative arrangement of visual elements.
 
 ### Trademarks
 
-Kayak Cartel™ and Every Shoreline. Every State. One Crew.™ are unregistered trademarks claimed by the Owner. Neither has been registered with the United States Patent and Trademark Office or any other trademark office.
+Kayak Cartel™ and Every Shoreline. Every State. One Crew.™ are unregistered trademarks claimed by the Owner. No trademark registration is asserted.
 
 ### Copyright
 
-© 2026 Andrew Nahmias (Andrew Jourdan). All rights reserved.
+© 2026 Andrew Jourdan Nahmias. All rights reserved.
 
-This repository is public. Public visibility is not a license. Apart from the limited rights that GitHub's Terms of Service give other GitHub users to view and fork public repositories within GitHub, no license is granted to copy, modify, distribute, publicly display or create derivative works from any part of this website or repository, in whole or in part, without the Owner's prior written permission. Requests for permission may be sent to session@kayakcartel.com.
+The [rights notice](LICENSE) permits ordinary website use and preserves rights under applicable law, GitHub’s terms, third-party licenses and existing agreements. For other uses of protected material, obtain written permission. Requests for permission may be sent to session@kayakcartel.com.
 
 ### Third-party material
 
@@ -109,3 +109,7 @@ Canonical URL: https://kayakcartel.com/. Preserve CNAME. Run `python3 scripts/ch
 The booking search is a preview. The dealer form prepares an email information request; nothing is sent until the visitor sends the email. Neither action creates a reservation, application or territory agreement.
 
 Review mobile and desktop layouts and email links before publishing. Main requires pull requests and Site checks, and force pushes and deletion should remain blocked. Domain transfer lock, auto-renewal, DNSSEC, GitHub Pages domain verification and delivery to the three published mailboxes require separate verification.
+
+## Protecting unpublished work
+
+Keep unpublished plans, pricing, partner negotiations and other confidential details out of website files, commit history, issues and pull requests. Use access-controlled storage and agree on confidentiality terms before sharing sensitive details. A copyright notice does not make public information confidential.

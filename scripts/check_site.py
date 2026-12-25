@@ -45,7 +45,7 @@ urls={n.text for n in ET.parse(ROOT/"sitemap.xml").findall(".//{http://www.sitem
 assert urls=={"https://kayakcartel.com/"}
 assert 'Booking preview' in texts["index.html"] and 'This search is a preview' in texts["index.html"], "Keep booking preview disclosure"
 assert 'Nothing is sent until you send that email' in texts["index.html"], "Keep email submission disclosure"
-assert "not a registered corporation" in texts["index.html"] and "belong to Andrew Jourdan" in texts["index.html"], "Keep the on-page legal notice (unregistered business, domain ownership)"
+assert "not a registered corporation" in texts["index.html"] and "belong to Andrew Jourdan Nahmias" in texts["index.html"], "Keep the on-page legal notice (unregistered business, domain ownership)"
 assert "Nothing on this site is an offer to sell a franchise" in texts["index.html"], "Keep the franchise no-offer disclaimer"
 # Fonts are self-hosted so visitors' IP addresses are not sent to Google Fonts.
 font_css=ROOT/"fonts"/"fonts.css"
