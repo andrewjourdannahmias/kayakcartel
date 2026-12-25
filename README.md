@@ -52,7 +52,7 @@ Nothing on this website or in this repository is an offer to sell, or a solicita
 
 ### Ownership
 
-The domain **kayakcartel.com** is registered to and held by **Andrew Nahmias**, professionally known as **Andrew Jourdan** (the "Owner").
+The domain **kayakcartel.com** is registered to and held by **Andrew Jourdan Nahmias** (the "Owner").
 
 The Owner reserves any rights held in the branding and original work listed below. Copyright covers protectable expression. Names and short phrases are listed only as brand identifiers.
 
@@ -67,7 +67,7 @@ Kayak Cartel™ and Every Shoreline. Every State. One Crew.™ are unregistered 
 
 ### Copyright
 
-© 2026 Andrew Nahmias (Andrew Jourdan). All rights reserved.
+© 2026 Andrew Jourdan Nahmias. All rights reserved.
 
 The [rights notice](LICENSE) permits ordinary website use and preserves rights under applicable law, GitHub’s terms, third-party licenses and existing agreements. For other uses of protected material, obtain written permission. Requests for permission may be sent to session@kayakcartel.com.
 
