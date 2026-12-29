@@ -141,7 +141,16 @@ a { color: inherit; }
 
 /* ---------- territory map ---------- */
 .territory { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px; align-items: start; }
-@media (max-width: 860px) { .territory { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .territory { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 440px) {
+  .territory .tilemap { grid-template-columns: repeat(11, minmax(24px, 1fr)); gap: 3px; min-width: 0; }
+  .tilemap .tile { padding: 0; }
+  .tilemap .tile:hover { transform: none; }
+  .territory .state-card { padding: 16px; overflow-wrap: anywhere; }
+}
+@media (max-width: 342px) {
+  .territory .tilemap { gap: 0.75px; }
+}
 .tilemap-scroll { overflow-x: auto; }
 .tilemap { display: grid; grid-template-columns: repeat(11, minmax(30px, 1fr)); gap: 5px; min-width: 360px; }
 .tile { aspect-ratio: 1; max-width: 100%; border: 0; border-radius: 6px; background: var(--river); color: #FBF6EC; font-family: var(--f-label); font-weight: 700; font-size: clamp(0.72rem, 1.5vw, 0.95rem); letter-spacing: 0.04em; cursor: pointer; transition: background .15s ease, transform .15s ease; }
